@@ -1,0 +1,5 @@
+
+INI
+[submodule "cashcraft"]
+    path = cashcraft
+    url = <https://github.com/Hypermostafa/CashCraft>

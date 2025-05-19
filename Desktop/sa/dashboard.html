@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CashCraft - Dashboard</title>
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+<body>
+    <script>
+        if (localStorage.getItem('darkmode') === 'active') {
+            document.body.classList.add('darkmode');
+        }
+    </script>
+
+    <div class="sidebar">
+        <div class="logo">
+            CashCraft
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html"><i class="fas fa-wallet"></i> Your Plans</a>
+                </li>
+                <li class="active">
+                    <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+                </li>
+                <li>
+                    <a href="quiz.html"><i class="fas fa-question-circle"></i> Quiz</a>
+                </li>
+                <li>
+                    <a href="articles.html"><i class="fas fa-book-reader"></i> Articles</a>
+                </li>
+                <li>
+                    <a href="video.html"><i class="fas fa-video"></i> Vidoes</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- Add this CSS in the head section of your dashboard.html file -->
+        <style>
+            .settings-btn {
+                background: none;
+                border: none;
+                color: #333; /* Dark color for white mode */
+                font-size: 16px;
+                cursor: pointer;
+                margin-right: 10px;
+                transition: color 0.3s ease;
+            }
+
+            .settings-btn:hover {
+                color: var(--secondary-color);
+            }
+
+            .darkmode .settings-btn {
+                color: #f1f1f1; /* White color in dark mode */
+            }
+        </style>
+
+        <!-- Then in the user-profile div, add the settings button before the logout button -->
+        <div class="user-profile">
+            <img src="IMG-20240719-WA0002.jpg" alt="Profile" class="avatar">
+            <span class="username">Mostafa</span>
+            <button class="settings-btn" onclick="window.location.href='settings.html'">
+                <i class="fas fa-cog"></i>
+            </button>
+            <button onclick="window.location.href='index.html'" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>FIRST PLAN</h1>
+            <div class="user-actions">
+                <button class="notification-btn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </button>
+                <button class="theme-toggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="dashboard-layout">
+            <div class="left-column">
+                <div class="chart-column">
+                    <div class="chart-container">
+                        <canvas id="budgetChart"></canvas>
+                    </div>
+                </div>
+                
+                <div class="budget-tips">
+                    <h3><i class="fas fa-lightbulb"></i> Budget Tips</h3>
+                    <div id="tips-container">Loading tips...</div>
+                </div>
+            </div>
+         
+            <div class="right-column">
+                <div class="calendar-container" id="calendar-container">
+                    <!-- Calendar will be inserted here by JavaScript -->
+                </div>
+                <div class="stats-column" id="stats-container">
+                    <!-- Stats will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function loadTips(maxRetries = 3, retryDelay = 2000) {
+            const container = document.getElementById('tips-container');
+            container.innerHTML = 'Loading tips...';
+
+            for (let attempt = 1; attempt <= maxRetries; attempt++) {
+                try {
+                    // Update this URL to match your back-end's address and port
+                    const apiUrl = 'http://localhost:5184/api/tips/getTips';
+                    const res = await fetch(apiUrl, {
+                        method: 'GET',
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+
+                    if (!res.ok) {
+                        const errorData = await res.json().catch(() => ({}));
+                        const message = errorData.message || `HTTP Error: ${res.status}`;
+                        if (res.status === 429) {
+                            container.innerHTML = `<span class="error-message">Rate limit exceeded. Retrying...</span>`;
+                            if (attempt < maxRetries) {
+                                await new Promise(resolve => setTimeout(resolve, retryDelay * attempt));
+                                continue;
+                            }
+                            throw new Error('Rate limit exceeded. Please try again later.');
+                        }
+                        throw new Error(message);
+                    }
+
+                    const tips = await res.json();
+                    container.innerHTML = '';
+
+                    if (!Array.isArray(tips)) {
+                        throw new Error('Unexpected response format: Expected an array of tips.');
+                    }
+
+                    tips.forEach(tip => {
+                        const tipItem = document.createElement('div');
+                        tipItem.className = 'tip-item';
+                        tipItem.innerHTML = `
+                            <div class="tip-icon">
+                                <i class="fas ${tip.icon || 'fa-question-circle'}"></i>
+                            </div>
+                            <div class="tip-content">
+                                <div class="tip-title">${tip.title || 'No Title'}</div>
+                                <div class="tip-description">${tip.description || 'No Description'}</div>
+                            </div>
+                        `;
+                        container.appendChild(tipItem);
+                    });
+                    console.log('Tips loaded successfully:', tips);
+                    return;
+                } catch (error) {
+                    console.error(`Attempt ${attempt} failed:`, error);
+                    if (attempt === maxRetries) {
+                        container.innerHTML = `<span class="error-message">Failed to load tips: ${error.message}</span>`;
+                    }
+                }
+            }
+        }
+
+        loadTips();
+    </script>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

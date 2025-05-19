@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articles - Cash Craft</title>
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+
+        .articles-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .featured-articles {
+            background-color: var(--primary-color);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 40px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+        }
+        
+        .featured-articles h2 {
+            margin-bottom: 0;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            flex: 0.4;
+            padding-right: 15px;
+        }
+        
+        .featured-banner {
+            width: 60%;
+            display: flex;
+            gap: 6px;
+            overflow: hidden;
+        }
+        
+        .featured-image {
+            flex: 1;
+            height: 90px;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+        }
+        
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.5s ease;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 3px;
+        }
+
+        
+        .featured-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 70px;
+            margin-top: 60px;
+            padding: 20px;
+        }
+
+        .featured-articles h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+        
+        .featured-banner {
+            width: 100%;
+            height: 120px;
+            display: flex;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        
+        .featured-banner img {
+            width: 100%;
+            object-fit: cover;
+        }
+        
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 70px;
+            margin-top: 60px;
+            padding: 20px;
+        }
+        
+        .article-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            margin-bottom: 30px;    
+        }
+        
+        .article-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+        
+        .article-image {
+            width: 100%;
+            height: 180px;
+            overflow: hidden;
+        }
+        
+        .article-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .article-content {
+            padding: 15px;
+        }
+        
+        .article-title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+        
+        .filter-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+        }
+        
+        .filter-tab {
+            padding: 8px 20px;
+            border-radius: 20px;
+            background-color: #384548;
+            color: white;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-tab.active {
+            background-color: var(--secondary-color, #6099a5);
+            color: white;
+        }
+        
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background-color: #384548;
+            border-radius: 20px;
+            padding: 8px 15px;
+            width: 300px;
+            margin-right: 15px;
+            color: white;
+        }
+        
+        .search-bar input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 100%;
+            margin-left: 10px;
+            color: white;
+        }
+        
+        .filters-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            gap: 15px;
+            background-color: #1e2729;
+            padding: 10px 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            width: 300px;
+        }
+        
+        .filter-tabs {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 25px;
+            overflow-x: auto;
+            padding: 5px 0;
+        }
+        
+        .filter-tab {
+            padding: 12px 25px;
+            border-radius: 20px;
+            background-color: #384548;
+            color: white;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            font-weight: 500;
+        }
+        
+        .filter-tab.active {
+            background-color: var(--secondary-color, #6099a5);
+            color: white;
+        }
+        
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background-color: #384548;
+            border-radius: 20px;
+            padding: 8px 15px;
+            width: 40px;
+            color: white;
+            transition: width 0.3s ease;
+            overflow: hidden;
+        }
+        
+        .search-bar:hover {
+            width: 250px;
+        }
+        
+        .search-bar input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 100%;
+            margin-left: 10px;
+            color: white;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .search-bar:hover input {
+            opacity: 1;
+        }
+        
+        .search-bar i {
+            font-size: 16px;
+        }
+        
+
+        .darkmode .article-card {
+            background-color: #2c3639;
+        }
+        
+        .darkmode .article-title {
+            color: var(--secondary-color);
+        }
+        
+        .darkmode .filter-tab {
+            background-color: #384548;
+            color: #f1f1f1;
+        }
+        
+        .darkmode .filter-tab.active {
+            background-color: var(--secondary-color);
+        }
+        
+        .darkmode .search-bar {
+            background-color: #384548;
+            color: #f1f1f1;
+        }
+        
+        .darkmode .search-bar input {
+            color: #f1f1f1;
+        }
+        
+        @media (max-width: 768px) {
+            .article-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .article-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            CashCraft
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="homepage.html"><i class="fas fa-wallet"></i> Your Plans</a>
+                </li>
+                <li>
+                    <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+                </li>
+                <li>
+                    <a href="quiz.html"><i class="fas fa-question-circle"></i> Quiz</a>
+                </li>
+                <li class="active">
+                    <a href="articles.html"><i class="fas fa-book-reader"></i> Articles</a>
+                </li>
+                <li>
+                    <a href="video.html"><i class="fas fa-video"></i> Videos</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- Add this CSS in the head section of your articles.html file -->
+        <style>
+            .settings-btn {
+                background: none;
+                border: none;
+                color: #333; /* Dark color for white mode */
+                font-size: 16px;
+                cursor: pointer;
+                margin-right: 10px;
+                transition: color 0.3s ease;
+            }
+
+            .settings-btn:hover {
+                color: var(--secondary-color);
+            }
+
+            .darkmode .settings-btn {
+                color: #f1f1f1; /* White color in dark mode */
+            }
+        </style>
+        
+        <!-- Then in the user-profile div, add the settings button before the logout button -->
+        <div class="user-profile">
+            <img src="IMG-20240719-WA0002.jpg" alt="Profile" class="avatar">
+            <span class="username">Mostafa</span>
+            <button class="settings-btn" onclick="window.location.href='settings.html'">
+                <i class="fas fa-cog"></i>
+            </button>
+            <button onclick="window.location.href='index.html'" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>ARTICLES</h1>
+            <div class="user-actions">
+                <button class="notification-btn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </button>
+                <button class="theme-toggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+        </div>
+        <div class="filter-tabs">
+            <div class="filter-tab active">ALL</div>
+            <div class="filter-tab">SUCCESS STORIES</div>
+            <div class="filter-tab">FINANCIAL LITERACY</div>
+            <div class="filter-tab">INVESTING</div>
+        </div>
+        <div class="articles-container">
+            <div class="filters-row">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search">
+                </div>
+            </div>
+            
+            
+
+            <div class="featured-articles">
+                <h2>BEST ARTICLES OF THIS WEEK</h2>
+                <div class="featured-banner">
+                    <div class="featured-image">
+                        <img src="1.webp" alt="Featured Article 1">
+                    </div>
+                    <div class="featured-image">
+                        <img src="2.webp" alt="Featured Article 2">
+                    </div>
+                    <div class="featured-image">
+                        <img src="3.webp" alt="Featured Article 3">
+                    </div>
+                </div>
+            </div>
+
+            <div class="article-grid">
+                <div class="article-card" onclick="window.location.href='articledetails.html?id=1'">
+                    <div class="article-image">
+                        <img src="2.webp" alt="Budgeting 101">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-title">
+                            <i class="fas fa-wallet"></i> Budgeting 101: Take Control of Your Money
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card" onclick="window.location.href='articledetails.html?id=2'">
+                    <div class="article-image">
+                        <img src="3.webp" alt="From Broke to Financially Free" >
+                    </div>
+                    <div class="article-content">
+                        <div class="article-title">
+                            <i class="fas fa-chart-line"></i> From Broke to Financially Free
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="4.webp" alt="Investing for Beginners">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-title">
+                            <i class="fas fa-chart-pie"></i> Investing for Beginners: Stocks, Bonds & More
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="5.webp" alt="Money Tips">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-title">
+                            <i class="fas fa-piggy-bank"></i> Money Tips for Everyday Savings
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-card">
+                    <div class="article-image">
+                        <img src="1.webp" alt="Breaking the Paycheck-to-Paycheck Cycle">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-title">
+                            <i class="fas fa-sync-alt"></i> Breaking the Paycheck-to-Paycheck Cycle
+                        </div>
+                    </div>
+                </div>
+
+              
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const themeToggle = document.querySelector('.theme-toggle');
+        const themeIcon = themeToggle.querySelector('i');
+    
+        function updateThemeIcon(isDark) {
+            themeIcon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+        }
+    
+        const isDarkMode = localStorage.getItem('darkmode') === 'active';
+        if (isDarkMode) {
+            document.body.classList.add('darkmode');
+        }
+        updateThemeIcon(isDarkMode);
+    
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('darkmode');
+            const isDarkMode = document.body.classList.contains('darkmode');
+            localStorage.setItem('darkmode', isDarkMode ? 'active' : 'inactive');
+            updateThemeIcon(isDarkMode);
+        });
+        
+        const searchInput = document.querySelector('.search-bar input');
+        const articleCards = document.querySelectorAll('.article-card');
+        
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase().trim();
+            
+            articleCards.forEach(card => {
+                const title = card.querySelector('.article-title').textContent.toLowerCase();
+                if (searchTerm === '' || title.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+        
+        const filterTabs = document.querySelectorAll('.filter-tab');
+        
+        filterTabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                filterTabs.forEach(t => t.classList.remove('active'));
+                
+                this.classList.add('active');
+                
+                const filter = this.textContent.trim().toLowerCase();
+                
+                if (filter === 'all') {
+                    articleCards.forEach(card => {
+                        card.style.display = 'block';
+                    });
+                    return;
+                }
+                
+                articleCards.forEach(card => {
+                    const title = card.querySelector('.article-title').textContent.toLowerCase();
+                    if (title.includes(filter)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

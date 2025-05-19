@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CashCraft - Dashboard</title>
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <script>
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.body.classList.add('darkmode');
+        }
+    </script>
+    <div class="sidebar">
+        <div class="logo">
+            <span>CashCraft</span>
+        </div>
+        <nav>
+            <ul>
+                <li class="active">
+                    <a href="#plans"><i class="fas fa-wallet"></i> Your Plans</a>
+                </li>
+
+                <li>
+                    <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+                </li>
+                <li>
+                    <a href="quiz.html"><i class="fas fa-question-circle"></i> Quiz</a>
+                </li>
+                <li>
+                    <a href="articles.html"><i class="fas fa-book-reader"></i> Articles</a>
+                </li>
+                <li>
+                    <a href="video.html"><i class="fas fa-video"></i> Videos</a>
+                </li>
+            </ul>
+        </nav>
+       <style>
+        .settings-btn {
+            background: none;
+            border: none;
+            color: #333; /* Dark color for white mode */
+            font-size: 16px;
+            cursor: pointer;
+            margin-right: 10px;
+            transition: color 0.3s ease;
+        }
+
+        .settings-btn:hover {
+            color: var(--secondary-color);
+        }
+
+        .darkmode .settings-btn {
+            color: #f1f1f1; /* White color in dark mode */
+        }
+        
+     </style>
+        <div class="user-profile">
+            <img src="IMG-20240719-WA0002.jpg" alt="Profile" class="avatar">
+            <span class="username">Mostafa</span>
+            <button class="settings-btn" onclick="window.location.href='settings.html'">
+                <i class="fas fa-cog"></i>
+            </button>
+            <button onclick="window.location.href='index.html'" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>Your Plans</h1>
+
+            <div class="user-actions">
+                <button class="notification-btn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </button>
+                <button class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+
+
+            <script>
+                document.addEventListener('DOMContentLoaded', () => {
+                    const themeToggle = document.querySelector('.theme-toggle');
+                    const themeIcon = themeToggle.querySelector('i');
+
+                    function updateThemeIcon(isDark) {
+                        themeIcon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+                    }
+
+   
+                    updateThemeIcon(document.body.classList.contains('darkmode'));
+
+
+                    themeToggle.addEventListener('click', () => {
+                        document.body.classList.toggle('darkmode');
+                        const isDarkMode = document.body.classList.contains('darkmode');
+                        localStorage.setItem('darkMode', isDarkMode);
+                        updateThemeIcon(isDarkMode);
+                    });
+                });
+            </script>
+        </div>
+
+
+        <div class="plans-container" id="plans-container">
+            <script>
+                // Load all plans from localStorage
+                function loadPlans() {
+                    const plans = [];
+                    // Check for the first plan
+                    const firstPlan = localStorage.getItem('firstPlan');
+                    if (firstPlan) {
+                        const planData = JSON.parse(firstPlan);
+                        planData.id = 'firstPlan';
+                        plans.push(planData);
+                    }
+                    
+                    // Check for additional plans (plan2, plan3, etc.)
+                    for (let i = 2; i <= 10; i++) {
+                        const planKey = `plan${i}`;
+                        const plan = localStorage.getItem(planKey);
+                        if (plan) {
+                            const planData = JSON.parse(plan);
+                            planData.id = planKey;
+                            plans.push(planData);
+                        }
+                    }
+                    
+                    return plans;
+                }
+                
+                const plans = loadPlans();
+                
+                if (plans.length > 0) {
+                    // Create HTML for each plan
+                    plans.forEach(planData => {
+                        document.write(`
+                            <div class="plan-card" data-plan-id="${planData.id}">
+                                <div class="plan-header">
+                                    <h3 class="plan-title">${planData.name || 'Unnamed Plan'}</h3>
+                                    <input type="text" class="rename-input" style="display: none;">
+                                    <span class="date">Today</span>
+                                </div>
+                                <div class="plan-content">
+                                    <div class="progress-circle">
+                                        <svg viewBox="0 0 36 36" class="circular-chart">
+                                            <path d="M18 2.0845
+                                                a 15.9155 15.9155 0 0 1 0 31.831
+                                                a 15.9155 15.9155 0 0 1 0 -31.831"
+                                                stroke-dasharray="75, 100"
+                                            />
+                                        </svg>
+                                    </div>
+                                    <div class="plan-details">
+                                        <p class="total">Total: ${planData.currencySymbol || '$'}<span class="plan-total">${planData.total.toFixed(2)}</span></p>
+                                    </div>
+                                </div>
+                                <div class="plan-actions">
+                                    <button class="action-btn view-btn" title="View" onclick="viewPlan('${planData.id}')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" title="Rename" onclick="startRename(this)">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="action-btn delete-btn" title="Delete" onclick="showDeleteConfirmation('${planData.id}')">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        `);
+                    });
+                    
+                    // Add the "Add Another Plan" button
+                    document.write(`
+                        <button onclick="window.location.href='addplan.html'" class="add-plan-card">
+                            <i class="fas fa-plus"></i>
+                            <span>Add Another Plan</span>
+                        </button>
+                    `);
+                } else {
+                    document.write(`
+                        <div class="empty-state" style="
+                            position: absolute;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%, -50%);
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+                            text-align: center;
+                            width: 100%;
+                        ">
+                            <h2 style="color: var(--text-color); margin-bottom: 20px; font-size: 24px;">No Plans Yet</h2>
+                            <p style="color: var(--text-color); margin-bottom: 30px; opacity: 0.8;">Create your first plan to start managing your budget!</p>
+                            <button onclick="window.location.href='addplan.html'" style="
+                                background-color: var(--primary-color);
+                                color: white;
+                                border: none;
+                                padding: 12px 24px;
+                                border-radius: 6px;
+                                cursor: pointer;
+                                font-size: 16px;
+                                display: flex;
+                                align-items: center;
+                                gap: 8px;
+                                transition: background-color 0.3s;
+                            ">
+                                <i class="fas fa-plus"></i>
+                                Add First Plan
+                            </button>
+                        </div>
+                    `);
+                }
+            </script>
+        </div>
+    </div>
+
+    <script src="homepage.js"></script>
+    <script>
+        function startRename(button) {
+            const card = button.closest('.plan-card');
+            const titleElement = card.querySelector('.plan-title');
+            const input = card.querySelector('.rename-input');
+            
+            input.value = titleElement.textContent;
+            titleElement.style.display = 'none';
+            input.style.display = 'block';
+            input.focus();
+
+            function handleRename(e) {
+                if (e.key === 'Enter') {
+                    titleElement.textContent = input.value;
+                    titleElement.style.display = 'block';
+                    input.style.display = 'none';
+                } else if (e.key === 'Escape') {
+                    titleElement.style.display = 'block';
+                    input.style.display = 'none';
+                }
+            }
+
+            function handleBlur() {
+                titleElement.style.display = 'block';
+                input.style.display = 'none';
+                input.removeEventListener('keyup', handleRename);
+                input.removeEventListener('blur', handleBlur);
+            }
+
+            input.addEventListener('keyup', handleRename);
+            input.addEventListener('blur', handleBlur);
+        }
+    </script>
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const planData = JSON.parse(localStorage.getItem('firstPlan'));
+            if (planData) {
+                const totalSpan = document.getElementById('plan-total');
+                totalSpan.textContent = planData.total.toFixed(2);
+                
+                // Update plan title if it exists
+                const planTitle = document.querySelector('.plan-title');
+                if (planTitle) {
+                    planTitle.textContent = planData.name || 'FIRST PLAN';
+                }
+                
+                // Update currency symbol if it exists
+                const totalElement = document.querySelector('.total');
+                if (totalElement) {
+                    totalElement.innerHTML = `Total: ${planData.currencySymbol || '$'}<span id="plan-total">${planData.total.toFixed(2)}</span>`;
+                }
+   
+                const circularPath = document.querySelector('.circular-chart path');
+
+                const progress = Math.min((planData.total / 1000) * 100, 100);
+                circularPath.setAttribute('stroke-dasharray', `${progress}, 100`);
+            }
+        });
+    </script>
+
+    <div class="dialog-overlay" id="deleteDialog" style="display: none;">
+        <div class="confirm-dialog">
+            <h3>Delete Plan</h3>
+            <p>Are you sure you want to delete this plan?</p>
+            <div class="dialog-buttons">
+                <button class="dialog-btn cancel-btn" onclick="cancelDelete()">Cancel</button>
+                <button class="dialog-btn confirm-btn" onclick="confirmDelete()">Delete</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        let planToDelete = null;
+
+        function showDeleteConfirmation(planId) {
+            planToDelete = planId;
+            document.getElementById('deleteDialog').style.display = 'block';
+        }
+
+        function cancelDelete() {
+            document.getElementById('deleteDialog').style.display = 'none';
+            planToDelete = null;
+        }
+
+        // Function to view a plan (set as active and redirect to dashboard)
+        function viewPlan(planId) {
+            // Set the active plan in localStorage
+            localStorage.setItem('activePlan', planId);
+            // Redirect to dashboard
+            window.location.href = 'dashboard.html';
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Update progress circles for all plans
+            document.querySelectorAll('.plan-card').forEach(card => {
+                const planId = card.getAttribute('data-plan-id');
+                const planData = JSON.parse(localStorage.getItem(planId));
+                if (planData) {
+                    const circularPath = card.querySelector('.circular-chart path');
+                    const progress = Math.min((planData.total / 1000) * 100, 100);
+                    circularPath.setAttribute('stroke-dasharray', `${progress}, 100`);
+                }
+            });
+        });
+
+        function confirmDelete() {
+            if (planToDelete) {
+                // Remove the plan from localStorage
+                localStorage.removeItem(planToDelete);
+                
+                // If this was the active plan, clear that too
+                if (localStorage.getItem('activePlan') === planToDelete) {
+                    localStorage.removeItem('activePlan');
+                }
+                
+                // Remove the plan card from the UI
+                const planCard = document.querySelector(`.plan-card[data-plan-id="${planToDelete}"]`);
+                if (planCard) {
+                    planCard.remove();
+                }
+                
+                // Hide the dialog
+                document.getElementById('deleteDialog').style.display = 'none';
+                planToDelete = null;
+                
+                // If no plans left, refresh to show empty state
+                const remainingPlans = document.querySelectorAll('.plan-card');
+                if (remainingPlans.length === 0) {
+                    location.reload();
+                }
+            }
+        }
+    </script>
+    <script>
+
+        document.querySelector('.theme-toggle').addEventListener('click', () => {
+            document.body.classList.toggle('darkmode');
+            localStorage.setItem('darkMode', document.body.classList.contains('darkmode'));
+        });
+    </script>
+
+    <script>
+        document.querySelector('a[href="dashboard.html"]').addEventListener('click', function(e) {
+            const planData = localStorage.getItem('firstPlan');
+            if (!planData) {
+                e.preventDefault();
+                const messageHTML = `
+                    <div class="message-overlay">
+                        <div class="dashboard-redirect-message">
+                            <h3>No Plan Available</h3>
+                            <p>Please create a plan first to access the dashboard</p>
+                            <div class="redirect-buttons">
+                                <button onclick="window.location.href='addplan.html'" class="redirect-btn create-plan-redirect">
+                                    Create Plan
+                                </button>
+                                <button onclick="this.parentElement.parentElement.parentElement.remove()" class="redirect-btn cancel-redirect">
+                                    Cancel
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                document.body.insertAdjacentHTML('beforeend', messageHTML);
+            }
+        });
+    </script>
+</body>
+</html>
