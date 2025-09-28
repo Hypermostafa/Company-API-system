@@ -1,0 +1,6 @@
+@Shpopping_HostAddress = http://localhost:5285
+
+GET {{Shpopping_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
