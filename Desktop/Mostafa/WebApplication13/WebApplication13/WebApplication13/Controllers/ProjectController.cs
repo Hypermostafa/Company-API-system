@@ -105,11 +105,15 @@ namespace WebApplication13.Controllers
             project.endDate = dto.endDate;
             project.budget = dto.budget;
 
+
+            await _projectRepo.UpdateProjectEmployees(id, dto.Employees);
+
             await _projectRepo.Update(project);
             await _projectRepo.SaveChanges();
 
-            return Ok();
+            return Ok("Project updated successfully");
         }
+
 
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteProject(int id)

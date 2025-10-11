@@ -54,20 +54,9 @@ namespace WebApplication13.Controllers
             await _contractRepo.Create(contract);
             await _contractRepo.SaveChanges();
 
-            var readDto = new ReadContract
-            {
-                id = contract.Id,
-                contractNumber = contract.contractnumber,
-                startDate = contract.startDate,
-                endDate = contract.endDate,
-                Salary = contract.salary,
-                EmployeeId = contract.EmployeeId,
-                EmployeeName = contract.Employee.name
-                
-            };
-
-            return Ok(readDto);
+            return Ok("Contract Created");
         }
+
         [HttpPut("{id}")]
         public async Task<IActionResult> UpdateContract(int id, CreateContract dto)
         {

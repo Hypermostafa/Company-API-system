@@ -49,5 +49,33 @@ namespace WebApplication13.Repositorys.Normal_Repository_s.ProjectRepo
                 .AnyAsync();
             return project;
         }
+        public async Task UpdateProjectEmployees(int projectId, List<int> employeeIds)
+        {
+
+            var project = await _context.Projects
+                                        .Include(p => p.Employees)
+                                        .FirstOrDefaultAsync(p => p.id == projectId);
+
+            if (project == null) return;
+
+
+            project.Employees.Clear();
+
+
+
+            if (employeeIds != null && employeeIds.Any())
+            {
+                foreach (var employeeId in employeeIds)
+                {
+                    var employee = await _context.Employees.FindAsync(employeeId);
+                    if (employee != null)
+                    {
+                        project.Employees.Add(employee);
+                    }
+                }
+            }
+
+
+        }
     }
 }

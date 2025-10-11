@@ -1,71 +1,71 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\",
+  "WorkspaceRootPath": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\projectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\projectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\iprojectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\iprojectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Contracts.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\employeedto\\reademployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\employeedto\\reademployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\employeedto\\reademployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\employeedto\\createemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\employeedto\\createemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\employeedto\\createemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\generics\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\generics\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\generics\\igenericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\generics\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\generics\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\generics\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Projects.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\projectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\projectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\iprojectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\projectrepo\\iprojectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\contractdto\\createcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\contractdto\\createcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\contractdto\\createcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\departmentdto\\createdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\departmentdto\\createdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\departmentdto\\createdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\contractrepo\\contractrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\contractrepo\\contractrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\contractrepo\\contractrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -75,54 +75,54 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.EmployeeProject.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\projectdto\\createproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\projectdto\\createproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\projectdto\\createproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\contractdto\\readcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\contractdto\\readcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\contractdto\\readcontract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\projectdto\\readproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\projectdto\\readproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\projectdto\\readproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\employeerepo\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\employeerepo\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\employeerepo\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\employeerepo\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\employeerepo\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\employeerepo\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\contractrepo\\icontractrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\contractrepo\\icontractrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\contractrepo\\icontractrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\departmentrepo\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\departmentrepo\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\departmentrepo\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\departmentrepo\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\repositorys\\normal repository\u0027s\\departmentrepo\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\repositorys\\normal repository\u0027s\\departmentrepo\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyy/True/SqlTable/dbo.Contracts.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\applicationdatabase\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\applicationdatabase\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\applicationdatabase\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -138,31 +138,29 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyy/True/SqlTable/dbo.Projects.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\departmentdto\\readdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\departmentdto\\readdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\departmentdto\\readdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\dto\u0027s\\departmentdto\\updatedepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\dto\u0027s\\departmentdto\\updatedepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\dto\u0027s\\departmentdto\\updatedepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010184558_firs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication13\\Migrations\\20251010184558_firs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010184558_firs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010181353_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication13\\Migrations\\20251010181353_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010181353_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\source\\repos\\webapplication13\\webapplication13\\migrations\\20251011114207_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|c:\\users\\tata\\desktop\\mostafa\\webapplication13\\webapplication13\\webapplication13\\migrations\\20251011114207_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB3DDE05-CA4E-456D-BF57-32F2B84DF97E}|WebApplication13\\WebApplication13.csproj|solutionrelative:webapplication13\\migrations\\20251011114207_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -173,42 +171,16 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "iGenericRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
-              "RelativeToolTip": "WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T18:17:22.748Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "GenericRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
-              "RelativeToolTip": "WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBYAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T18:17:07.409Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "EmployeeController.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\EmployeeController.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Controllers\\EmployeeController.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\EmployeeController.cs*",
-              "RelativeToolTip": "WebApplication13\\Controllers\\EmployeeController.cs*",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "WebApplication13\\Controllers\\EmployeeController.cs",
               "ViewState": "AgIAAG8AAAAAAAAAAAAgwIcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T18:18:12.777Z",
@@ -216,246 +188,255 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CreateEmployee.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
-              "RelativeToolTip": "WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T18:20:38.708Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ContractController.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\ContractController.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\ContractController.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Controllers\\ContractController.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\ContractController.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\ContractController.cs",
               "RelativeToolTip": "WebApplication13\\Controllers\\ContractController.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAowEAAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwDoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T21:25:09.059Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "Contract.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Contract.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Contract.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Models\\Contract.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Contract.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Contract.cs",
               "RelativeToolTip": "WebApplication13\\Models\\Contract.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T17:46:51.362Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-10T17:46:51.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "WebApplication13\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwGsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:47:45.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReadEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
+              "RelativeToolTip": "WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T18:20:49.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\Program.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Program.cs",
+              "RelativeToolTip": "WebApplication13\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T18:05:58.983Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "DepartmentController.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\DepartmentController.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\Controllers\\DepartmentController.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\DepartmentController.cs",
-              "RelativeToolTip": "WebApplication13\\Controllers\\DepartmentController.cs",
-              "ViewState": "AgIAAFAAAAAAAAAAAAAgwGsAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T19:47:45.123Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ReadEmployee.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
-              "RelativeToolTip": "WebApplication13\\DTO\u0027s\\EmployeeDto\\ReadEmployee.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T18:20:49.227Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Program.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\Program.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Program.cs",
-              "RelativeToolTip": "WebApplication13\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T18:05:58.983Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "dbo.Contracts [Data]",
+              "Title": "dbo.Contracts.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Contracts.sql",
-              "ToolTip": "dbo.Contracts [Data]",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Contracts.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-11T12:16:09.683Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T12:16:09.683Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "dbo.Projects [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Projects.sql",
-              "ToolTip": "dbo.Projects [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-11T12:28:50.065Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 2,
               "Title": "ProjectController.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\ProjectController.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Controllers\\ProjectController.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\ProjectController.cs",
               "RelativeToolTip": "WebApplication13\\Controllers\\ProjectController.cs",
-              "ViewState": "AgIAAG8AAAAAAAAAAAAMwH8AAABPAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAIAwwGkAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T10:31:53.896Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ProjectRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
-              "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowDIAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T10:30:01.227Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 1,
               "Title": "iProjectRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\iProjectRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\iProjectRepo.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\iProjectRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\iProjectRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\iProjectRepo.cs",
               "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\iProjectRepo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAgAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T10:25:42.06Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
+              "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ProjectRepo\\ProjectRepo.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwDgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T10:30:01.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
+              "RelativeToolTip": "WebApplication13\\DTO\u0027s\\EmployeeDto\\CreateEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T18:20:38.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
+              "RelativeToolTip": "WebApplication13\\Repositorys\\Generics\\GenericRepo.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T18:17:07.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "iGenericRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
+              "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
+              "RelativeToolTip": "WebApplication13\\Repositorys\\Generics\\iGenericRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T18:17:22.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "dbo.Projects.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Projects.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Projects.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-11T12:28:50.065Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 14,
               "Title": "CreateContract.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\CreateContract.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\CreateContract.cs",
               "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\ContractDto\\CreateContract.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\CreateContract.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\CreateContract.cs",
               "RelativeToolTip": "WebApplication13\\DTO\u0027s\\ContractDto\\CreateContract.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T21:28:32.983Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-10T21:28:32.983Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "CreateDepartment.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\CreateDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\CreateDepartment.cs",
               "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\DepartmentDto\\CreateDepartment.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\CreateDepartment.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\CreateDepartment.cs",
               "RelativeToolTip": "WebApplication13\\DTO\u0027s\\DepartmentDto\\CreateDepartment.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T19:58:43.478Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-10T19:58:43.478Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "ContractRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\ContractRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\ContractRepo.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\ContractRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\ContractRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\ContractRepo.cs",
               "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\ContractRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T21:22:49.552Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-10T21:22:49.552Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "dbo.Employees [Data]",
+              "Title": "dbo.Employees.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Employees.sql",
-              "ToolTip": "dbo.Employees [Data]",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.Employees.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-11T12:35:43.817Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T12:35:43.817Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "dbo.EmployeeProject [Data]",
+              "Title": "dbo.EmployeeProject.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.EmployeeProject.sql",
-              "ToolTip": "dbo.EmployeeProject [Data]",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Companyyyy/True/SqlTable/dbo.EmployeeProject.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-11T12:29:12.354Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T12:29:12.354Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
               "Title": "ReadContract.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\ReadContract.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\ReadContract.cs",
               "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\ContractDto\\ReadContract.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\ReadContract.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ContractDto\\ReadContract.cs",
               "RelativeToolTip": "WebApplication13\\DTO\u0027s\\ContractDto\\ReadContract.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T21:29:09.498Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-10T21:29:09.498Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "CreateProject.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\CreateProject.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\CreateProject.cs",
               "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\ProjectDto\\CreateProject.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\CreateProject.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\CreateProject.cs",
               "RelativeToolTip": "WebApplication13\\DTO\u0027s\\ProjectDto\\CreateProject.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAUwBMAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T10:42:06.654Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T10:42:06.654Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
               "Title": "ReadProject.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\ReadProject.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\ReadProject.cs",
               "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\ProjectDto\\ReadProject.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\ReadProject.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\ProjectDto\\ReadProject.cs",
               "RelativeToolTip": "WebApplication13\\DTO\u0027s\\ProjectDto\\ReadProject.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T10:55:25.992Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T10:55:25.992Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 42,
               "Title": "20251011114207_first.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251011114207_first.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Migrations\\20251011114207_first.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Migrations\\20251011114207_first.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251011114207_first.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Migrations\\20251011114207_first.cs",
               "RelativeToolTip": "WebApplication13\\Migrations\\20251011114207_first.cs",
               "ViewState": "AgIAACsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -465,9 +446,9 @@
               "$type": "Document",
               "DocumentIndex": 23,
               "Title": "EmployeeRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\EmployeeRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\EmployeeRepo.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\EmployeeRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\EmployeeRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\EmployeeRepo.cs",
               "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\EmployeeRepo.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAowDIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -477,9 +458,9 @@
               "$type": "Document",
               "DocumentIndex": 24,
               "Title": "iEmployeeRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\iEmployeeRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\iEmployeeRepo.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\iEmployeeRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\iEmployeeRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\iEmployeeRepo.cs",
               "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\EmployeeRepo\\iEmployeeRepo.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -489,9 +470,9 @@
               "$type": "Document",
               "DocumentIndex": 22,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\appsettings.json",
               "RelativeDocumentMoniker": "WebApplication13\\appsettings.json",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\appsettings.json",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\appsettings.json",
               "RelativeToolTip": "WebApplication13\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -501,9 +482,9 @@
               "$type": "Document",
               "DocumentIndex": 25,
               "Title": "Project.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Project.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Project.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Models\\Project.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Project.cs",
               "RelativeToolTip": "WebApplication13\\Models\\Project.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -513,9 +494,9 @@
               "$type": "Document",
               "DocumentIndex": 26,
               "Title": "iContractRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\iContractRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\iContractRepo.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\iContractRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\iContractRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\iContractRepo.cs",
               "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\ContractRepo\\iContractRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -525,9 +506,9 @@
               "$type": "Document",
               "DocumentIndex": 28,
               "Title": "DepartmentRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\DepartmentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\DepartmentRepo.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\DepartmentRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\DepartmentRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\DepartmentRepo.cs",
               "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\DepartmentRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -537,9 +518,9 @@
               "$type": "Document",
               "DocumentIndex": 27,
               "Title": "iDepartmentRepo.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\iDepartmentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\iDepartmentRepo.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\iDepartmentRepo.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\iDepartmentRepo.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\iDepartmentRepo.cs",
               "RelativeToolTip": "WebApplication13\\Repositorys\\Normal Repository\u0027s\\DepartmentRepo\\iDepartmentRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -576,9 +557,9 @@
               "$type": "Document",
               "DocumentIndex": 29,
               "Title": "Department.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Department.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Department.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Models\\Department.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Department.cs",
               "RelativeToolTip": "WebApplication13\\Models\\Department.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAiwA8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -606,9 +587,9 @@
               "$type": "Document",
               "DocumentIndex": 36,
               "Title": "ReadDepartment.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\ReadDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\ReadDepartment.cs",
               "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\DepartmentDto\\ReadDepartment.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\ReadDepartment.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\ReadDepartment.cs",
               "RelativeToolTip": "WebApplication13\\DTO\u0027s\\DepartmentDto\\ReadDepartment.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -618,9 +599,9 @@
               "$type": "Document",
               "DocumentIndex": 31,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\ApplicationDataBase\\AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\ApplicationDataBase\\AppDbContext.cs",
               "RelativeDocumentMoniker": "WebApplication13\\ApplicationDataBase\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\ApplicationDataBase\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\ApplicationDataBase\\AppDbContext.cs",
               "RelativeToolTip": "WebApplication13\\ApplicationDataBase\\AppDbContext.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAowB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -630,9 +611,9 @@
               "$type": "Document",
               "DocumentIndex": 38,
               "Title": "UpdateDepartment.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\UpdateDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\UpdateDepartment.cs",
               "RelativeDocumentMoniker": "WebApplication13\\DTO\u0027s\\DepartmentDto\\UpdateDepartment.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\UpdateDepartment.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\DTO\u0027s\\DepartmentDto\\UpdateDepartment.cs",
               "RelativeToolTip": "WebApplication13\\DTO\u0027s\\DepartmentDto\\UpdateDepartment.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -642,9 +623,9 @@
               "$type": "Document",
               "DocumentIndex": 37,
               "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Models\\Employee.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Models\\Employee.cs",
               "RelativeToolTip": "WebApplication13\\Models\\Employee.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -654,9 +635,9 @@
               "$type": "Document",
               "DocumentIndex": 39,
               "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "WebApplication13\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Tata\\Desktop\\Mostafa\\WebApplication13\\WebApplication13\\WebApplication13\\Controllers\\WeatherForecastController.cs",
               "RelativeToolTip": "WebApplication13\\Controllers\\WeatherForecastController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -667,9 +648,9 @@
               "DocumentIndex": 40,
               "Title": "20251010184558_firs.cs",
               "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010184558_firs.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\Migrations\\20251010184558_firs.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010184558_firs.cs",
               "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010184558_firs.cs",
-              "RelativeToolTip": "WebApplication13\\Migrations\\20251010184558_firs.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010184558_firs.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T18:45:59.069Z"
@@ -679,9 +660,9 @@
               "DocumentIndex": 41,
               "Title": "20251010181353_first.cs",
               "DocumentMoniker": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010181353_first.cs",
-              "RelativeDocumentMoniker": "WebApplication13\\Migrations\\20251010181353_first.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010181353_first.cs",
               "ToolTip": "C:\\Users\\Tata\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010181353_first.cs",
-              "RelativeToolTip": "WebApplication13\\Migrations\\20251010181353_first.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\source\\repos\\WebApplication13\\WebApplication13\\Migrations\\20251010181353_first.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T18:13:53.745Z"

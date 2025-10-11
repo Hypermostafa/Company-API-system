@@ -7,8 +7,8 @@ namespace WebApplication13.Repositorys.Normal_Repository_s.ProjectRepo
     {
         Task<IEnumerable<Project>> GetOngoingProjects();
         Task<IEnumerable<Project>> GetProjectWithEmployees();
-
         Task<bool> ProjectHasEmployees(int projectId);
+        Task UpdateProjectEmployees(int projectId, List<int> employeeIds);
 
     }
 }
